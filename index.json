@@ -1,0 +1,72 @@
+[
+  {
+    "name": "common.txt",
+    "path": "Discovery/Web-Content/common.txt",
+    "description": "Common web content paths from multiple sources",
+    "tags": ["web", "discovery", "directories", "common"],
+    "category": "Discovery/Web-Content"
+  },
+  {
+    "name": "big.txt",
+    "path": "Discovery/Web-Content/big.txt",
+    "description": "Large web content discovery list",
+    "tags": ["web", "discovery", "directories", "large"],
+    "category": "Discovery/Web-Content"
+  },
+  {
+    "name": "rockyou.txt",
+    "path": "Passwords/Leaked-Databases/rockyou.txt",
+    "description": "RockYou leaked password database",
+    "tags": ["passwords", "leaked", "rockyou", "brute-force"],
+    "category": "Passwords/Leaked-Databases"
+  },
+  {
+    "name": "darkc0de.txt",
+    "path": "Passwords/darkc0de.txt",
+    "description": "Classic darkc0de password list",
+    "tags": ["passwords", "classic"],
+    "category": "Passwords"
+  },
+  {
+    "name": "xss-payload-list.txt",
+    "path": "Fuzzing/XSS/xss-payload-list.txt",
+    "description": "Comprehensive XSS payload list",
+    "tags": ["xss", "fuzzing", "payload", "injection"],
+    "category": "Fuzzing/XSS"
+  },
+  {
+    "name": "sqli-authbypass.txt",
+    "path": "Fuzzing/Databases/SQLi/sqli-authbypass.txt",
+    "description": "SQL injection authentication bypass payloads",
+    "tags": ["sqli", "fuzzing", "auth", "bypass", "injection"],
+    "category": "Fuzzing/Databases/SQLi"
+  },
+  {
+    "name": "lfi-linux.txt",
+    "path": "Fuzzing/LFI/lfi-linux.txt",
+    "description": "Linux local file inclusion traversal paths",
+    "tags": ["lfi", "linux", "fuzzing", "traversal"],
+    "category": "Fuzzing/LFI"
+  },
+  {
+    "name": "names.txt",
+    "path": "Usernames/names.txt",
+    "description": "Common first names for username enumeration",
+    "tags": ["usernames", "names", "enumeration"],
+    "category": "Usernames"
+  },
+  {
+    "name": "subdomains-top1million-5000.txt",
+    "path": "Discovery/DNS/subdomains-top1million-5000.txt",
+    "description": "Top 5000 subdomains for DNS enumeration",
+    "tags": ["dns", "subdomain", "discovery", "enumeration"],
+    "category": "Discovery/DNS"
+  },
+  {
+    "name": "directory-list-2.3-medium.txt",
+    "path": "Discovery/Web-Content/directory-list-2.3-medium.txt",
+    "description": "DirBuster medium directory list v2.3",
+    "tags": ["web", "discovery", "directories", "dirbuster", "medium"],
+    "category": "Discovery/Web-Content"
+  }
+]
