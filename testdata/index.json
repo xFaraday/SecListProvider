@@ -1,0 +1,58 @@
+[
+  {
+    "name": "common.txt",
+    "path": "Discovery/Web-Content/common.txt",
+    "description": "Common web content paths",
+    "tags": ["web", "discovery", "common"],
+    "category": "Discovery/Web-Content"
+  },
+  {
+    "name": "xss-payload-list.txt",
+    "path": "Fuzzing/XSS/xss-payload-list.txt",
+    "description": "XSS payloads for fuzzing",
+    "tags": ["xss", "fuzzing", "payload"],
+    "category": "Fuzzing/XSS"
+  },
+  {
+    "name": "rockyou.txt",
+    "path": "Passwords/Leaked-Databases/rockyou.txt",
+    "description": "RockYou leaked password database",
+    "tags": ["passwords", "leaked", "rockyou"],
+    "category": "Passwords/Leaked-Databases"
+  },
+  {
+    "name": "big.txt",
+    "path": "Discovery/Web-Content/big.txt",
+    "description": "Large web content discovery list",
+    "tags": ["web", "discovery", "large"],
+    "category": "Discovery/Web-Content"
+  },
+  {
+    "name": "sqli-authbypass.txt",
+    "path": "Fuzzing/Databases/SQLi/sqli-authbypass.txt",
+    "description": "SQL injection auth bypass payloads",
+    "tags": ["sqli", "fuzzing", "auth", "bypass"],
+    "category": "Fuzzing/Databases/SQLi"
+  },
+  {
+    "name": "darkc0de.txt",
+    "path": "Passwords/darkc0de.txt",
+    "description": "Classic password list",
+    "tags": ["passwords", "classic"],
+    "category": "Passwords"
+  },
+  {
+    "name": "names.txt",
+    "path": "Usernames/names.txt",
+    "description": "Common first names",
+    "tags": ["usernames", "names"],
+    "category": "Usernames"
+  },
+  {
+    "name": "lfi-linux.txt",
+    "path": "Fuzzing/LFI/lfi-linux.txt",
+    "description": "Linux LFI traversal paths",
+    "tags": ["lfi", "linux", "fuzzing", "traversal"],
+    "category": "Fuzzing/LFI"
+  }
+]
