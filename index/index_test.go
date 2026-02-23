@@ -136,3 +136,35 @@ func TestByNameNoResults(t *testing.T) {
 		t.Fatalf("expected 0 results, got %d", len(results))
 	}
 }
+
+func TestRandomReturnsOneEntry(t *testing.T) {
+	entries := loadTestIndex(t)
+	result, err := Random(entries)
+	if err != nil {
+		t.Fatalf("Random failed: %v", err)
+	}
+	found := false
+	for _, e := range entries {
+		if e.Name == result.Name {
+			found = true
+			break
+		}
+	}
+	if !found {
+		t.Fatalf("Random returned entry not in index: %s", result.Name)
+	}
+}
+
+func TestRandomEmptySlice(t *testing.T) {
+	_, err := Random([]Entry{})
+	if err == nil {
+		t.Fatal("expected error for empty slice, got nil")
+	}
+}
+
+func TestRandomNilSlice(t *testing.T) {
+	_, err := Random(nil)
+	if err == nil {
+		t.Fatal("expected error for nil slice, got nil")
+	}
+}

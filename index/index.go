@@ -3,6 +3,7 @@ package index
 import (
 	"encoding/json"
 	"fmt"
+	"math/rand"
 	"os"
 	"strings"
 )
@@ -66,4 +67,12 @@ func ByName(entries []Entry, name string) []Entry {
 		}
 	}
 	return results
+}
+
+// Random returns a single random entry from the given slice.
+func Random(entries []Entry) (Entry, error) {
+	if len(entries) == 0 {
+		return Entry{}, fmt.Errorf("no wordlists to choose from")
+	}
+	return entries[rand.Intn(len(entries))], nil
 }
